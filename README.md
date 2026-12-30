@@ -17,8 +17,8 @@ bash install.sh
 
 - Homebrew と zsh-autosuggestions を導入
 - Rust / pnpm / Vite+ のインストール（未導入の場合のみ）
-- [`natural-japanese`](https://github.com/coji/natural-japanese)スキルを取得し、Claude Code / Codexへインストール
-- `kuromoka-writing`スキルをClaude Code / Codex / Antigravity CLIへ配置
+- [`natural-japanese`](https://github.com/coji/natural-japanese)スキルを取得し、Claude Code / Codex / Antigravityへ配置
+- `kuromoka-writing`スキルをClaude Code / Codex / Antigravityへ配置
 - ほとんどの設定ファイルをホームディレクトリへシンボリックリンク（異なる既存ファイルは連番付き `.bak` にバックアップ）
 - Ghostty と Karabiner の設定を配置
 - Codexのカスタムエージェントを`~/.codex/agents/`へ通常ファイルとして同期（既存ファイルは連番付き `.bak` にバックアップ）
@@ -112,7 +112,7 @@ Claude Code / Codex 用の設定。macOS にリンクで配置する（`AGENTS.m
 | `codex-rescue.md` | OpenAI Codex プラグインへの委譲ルール |
 | `model-delegate.md` | 下位モデルへの実装委譲ルール（Fable → Opus、Opus → Sonnet） |
 | `skills/reload-rules/` | CLAUDE.md を再読み込みするスキル |
-| `skills/kuromoka-writing/` | 本人の希望と過去記事の傾向を絞り込み、本人らしい日本語で書く共通スキル。Claude Code / Codex / Antigravity CLIで共有する。`references/`の分析資料はスキルの見直し時だけ使う。`natural-japanese`はmacOSのインストーラーで外部から導入 |
+| `skills/kuromoka-writing/` | 本人の希望と過去記事の傾向を絞り込み、本人らしい日本語で書く共通スキル。Claude Code / Codex / Antigravityで共有する。`references/`の分析資料はスキルの見直し時だけ使う。`natural-japanese`はmacOSのインストーラーで外部から導入 |
 
 > **Note**: `settings.json` の SessionStart フックが呼ぶ `~/.claude/hooks/herdr-agent-state.sh` は、`herdr integration install claude` で自動生成・管理されるスクリプト（herdr の再インストール時に上書きされる）。このリポジトリでは管理しないため、herdr を使う環境では別途上記コマンドで導入する。
 

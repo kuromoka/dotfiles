@@ -152,7 +152,7 @@ if ! command -v vp &>/dev/null && [ ! -x "$HOME/.vite-plus/bin/vp" ]; then
 fi
 echo "Installing/updating natural-japanese..."
 pnpm dlx skills add coji/natural-japanese \
-  --global --agent claude-code codex --skill natural-japanese --yes
+  --global --agent claude-code codex antigravity-cli --skill natural-japanese --yes
 
 # Home dotfiles
 link "$DOTFILES/.zshrc"            "$HOME/.zshrc"
@@ -188,8 +188,9 @@ link "$DOTFILES/claude/skills/kuromoka-writing" "$CLAUDE_DIR/skills/kuromoka-wri
 link "$DOTFILES/claude/AGENTS.md"             "$CODEX_DIR/AGENTS.md"
 link "$DOTFILES/claude/skills/kuromoka-writing" "$CODEX_DIR/skills/kuromoka-writing"
 
-# Antigravity CLI
+# Antigravity (App / CLI / ACP)
 link "$DOTFILES/claude/skills/kuromoka-writing" "$HOME/.gemini/config/skills/kuromoka-writing"
+link "$HOME/.agents/skills/natural-japanese" "$HOME/.gemini/config/skills/natural-japanese"
 
 # ~/.codex/agents/* — Codex agent profiles must be standalone files
 ensure_directory "$CODEX_DIR/agents"
